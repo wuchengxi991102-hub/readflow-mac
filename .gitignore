@@ -1,0 +1,24 @@
+# Python & virtualenvs
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local runtime cache & build artifacts
+.cache/
+.build/
+*.icns
+
+# Secrets & local certificates (NEVER commit!)
+tts_config.json
+.env
+.env.*
+*.p12
+*.pem
+*.key
+*.crt
+
+# macOS clutter
+.DS_Store
+*.swp

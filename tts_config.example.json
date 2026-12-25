@@ -1,0 +1,11 @@
+{
+  "doubao": {
+    "api_key": "在这里填入火山引擎新版 API Key（填好后保存为 ~/Library/Application Support/ReadFlow/tts_config.json）",
+    "resource_id": "seed-tts-2.0",
+    "default_voice": "zh_female_shuangkuai_emo_v2_mars_bigtts",
+    "custom_voices": [
+      { "id": "zh_female_shuangkuai_emo_v2_mars_bigtts", "label": "豆包·爽快女声" },
+      { "id": "zh_male_m191_uranus_bigtts", "label": "豆包·沉稳男声" }
+    ]
+  }
+}
